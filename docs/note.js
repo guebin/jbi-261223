@@ -251,7 +251,7 @@ const BOOK={"comics":{
   "title": "정봉이 시작하기",
   "mail": [
    "계정 생성 요청",
-   "undefined@jbnu.ac.kr"
+   "xxxxx@jbnu.ac.kr"
   ],
   "get": "정봉이 내려받기",
   "files": [
