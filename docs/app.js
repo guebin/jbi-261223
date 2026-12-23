@@ -124,13 +124,17 @@ const kinds={
  pair:p=>`<div class="pair ${p.films.length>1?'more':''}">${comic(p.comic)}${reel(p.films)}</div>${remark(p)}<p class="credit">${esc(deck.credit)}</p>`,
  solo:p=>`<div class="pair one${p.key==='end'&&deck.start?' duo':''}">${comic(p.comic,'alone')}${p.key==='end'?begin():''}</div><p class="credit">${esc(deck.credit)}</p>`
 };
-const tabs=p=>p.sec&&p.key!=='end'&&pages.filter(q=>q.sec===p.sec).length>1?`<nav class="tabs" aria-label="이 장의 영상">${pages.filter(q=>q.sec===p.sec).map(q=>`<a href="#${q.key}"${q===p?' aria-current="true"':''}>${esc(q.title)}</a>`).join('')}</nav>`:p.key==='end'?`<button class="swap" data-do="all">${icon('table')}영상 모두 보기</button>`:'';
+// 머리줄 — 한 장에 여러 쪽이면 «일반업무: [공지 정리] hwp 서식 채우기»처럼 장 이름 바로 옆에 쪽 이름을 붙인다(대표 12-23 19:38)
+const star=p=>deck.remarks?.[p.key]?'<sup>*</sup>':'';
+const many=p=>p.sec&&p.key!=='end'&&pages.filter(q=>q.sec===p.sec).length>1;
+const head=p=>many(p)?esc(chapter(p.sec).title)+':':esc(p.title)+star(p);
+const tabs=p=>many(p)?`<nav class="tabs" aria-label="이 장의 영상">${pages.filter(q=>q.sec===p.sec).map(q=>`<a href="#${q.key}"${q===p?' aria-current="true"':''}>${esc(q.title)}${q===p?star(q):''}</a>`).join('')}</nav>`:p.key==='end'?`<button class="swap" data-do="all">${icon('table')}영상 모두 보기</button>`:'';
 const sheet=()=>`<div class="sheet"><table><thead><tr><th>장</th><th>영상</th><th>학생이 한 말</th><th>길이</th><th>받기</th></tr></thead><tbody>${chapters.map(c=>filmsOf(c.key).map((v,i,L)=>`<tr>${i?'':`<th rowspan="${L.length}">${esc(c.title)}</th>`}<td><a href="#${v.id}/play">${esc(v.title)}</a></td><td>“${esc(v.say[0].slice(0,40))}${v.say[0].length>40?'…':''}”</td><td>${v.wait?'':stamp(v.len)}</td><td>${v.wait?'':`<a href="${v.src}" download="${esc(saveAs(v))}" aria-label="${esc(v.title)} 내려받기">${icon('down')}</a>`}</td></tr>`).join('')).join('')}</tbody></table></div>`;
 function slide(p){
  const n=pages.indexOf(p)+1,c=chapter(p.sec);
  return `<section class="slide k-${p.kind}" data-key="${p.key}" aria-label="${esc(p.title)}">
  <header><a class="now" href="#${c?c.key:'home'}">${esc(c?c.title:deck.note)}</a><nav aria-label="장">${chapters.map(x=>`<a href="#${x.key}"${c===x?' aria-current="true"':''}>${esc(x.title)}</a>`).join('')}</nav></header>
- ${p.kind==='title'?'':`<h2><span>${esc(p.title)}${deck.remarks?.[p.key]?'<sup>*</sup>':''}</span>${tabs(p)}</h2>`}
+ ${p.kind==='title'?'':`<h2><span>${head(p)}</span>${tabs(p)}</h2>`}
  <div class="body">${kinds[p.kind](p)}</div>
  <div class="symbols"><a href="#home" title="처음 (Home)" aria-label="처음">${icon('first')}</a><button data-turn="-1" title="이전 (←)" aria-label="이전">${icon('prev')}</button><button data-turn="1" title="다음 (→)" aria-label="다음">${icon('next')}</button><a href="#toc" title="목차 (M)" aria-label="목차">${icon('list')}</a><button data-do="search" title="찾기 (/)" aria-label="찾기">${icon('search')}</button><button data-do="full" title="전체 화면 (F)" aria-label="전체 화면">${icon('full')}</button></div>
  <footer><span>${esc(deck.who)}</span><span>${esc(deck.note)}</span><span><em>${esc(deck.date)}</em><b>${n} / ${pages.length}</b></span></footer></section>`;
