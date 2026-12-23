@@ -626,28 +626,36 @@ const BOOK={"comics":{
   "say": [
    "pandas랑 matplotlib 되는 주피터 띄워줘"
   ],
-  "check": "설치 없이 바로 열리는지",
+  "check": "pandas와 matplotlib이 오류 없이 불러와지고 그래프가 나오는지",
   "scenes": [
    [
     0.0,
     "주피터 부탁"
    ],
    [
-    16.3,
+    14.6,
     "링크 받기"
    ],
    [
-    21.5,
+    19.2,
     "누르면 열림"
    ],
    [
-    24.1,
+    21.9,
     "학과 서버에서 돌아감"
+   ],
+   [
+    29.1,
+    "불러와 보기"
+   ],
+   [
+    40.1,
+    "그래프 그려 보기"
    ]
   ],
   "src": "videos/jupyter.mp4",
   "poster": "assets/posters/jupyter.jpg",
-  "len": 35.1,
+  "len": 51.3,
   "size": [
    1280,
    912
@@ -741,4 +749,4 @@ const BOOK={"comics":{
   ],
   "made": "학습지원-펭귄판다스-효과견본1.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"2892716810","assets/posters/concept.jpg":"3211466057","assets/posters/explorer.jpg":"86803725","assets/posters/food.jpg":"2480815040","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"2626912410","assets/posters/penguin.jpg":"3162896989","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"1673806289","videos/calc.mp4":"3546915162","videos/concept.mp4":"3809946286","videos/explorer.mp4":"4179206789","videos/food.mp4":"2965888664","videos/form.mp4":"2428375701","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"4279155304","videos/penguin.mp4":"2255843444","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"2892716810","assets/posters/concept.jpg":"3211466057","assets/posters/explorer.jpg":"86803725","assets/posters/food.jpg":"2480815040","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"2190736323","assets/posters/notice.jpg":"2626912410","assets/posters/penguin.jpg":"3162896989","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"1673806289","videos/calc.mp4":"3546915162","videos/concept.mp4":"3809946286","videos/explorer.mp4":"4179206789","videos/food.mp4":"2965888664","videos/form.mp4":"2428375701","videos/jupyter.mp4":"922766347","videos/notice.mp4":"4279155304","videos/penguin.mp4":"2255843444","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
