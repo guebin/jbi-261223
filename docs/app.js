@@ -94,7 +94,7 @@ function playerKey(key){
  else{const d=key==='1'?-2:2;v.currentTime=Math.max(0,Math.min((v.duration||1e9)-.05,v.currentTime+d));flash(v,d<0?'2초 뒤로':'2초 앞으로')}
  return true;
 }
-const comic=(id,c='')=>{const x=comicOf(id);return `<section class="block comic ${c}"><h3>${c==='alone'?'':esc(deck.names.comic)}<button data-big="${id}">${icon('big')}크게 보기</button></h3><button class="pic" data-big="${id}" aria-label="만화 크게 보기"><img src="${x.src}" alt="${esc(x.alt)}"></button></section>`};
+const comic=(id,c='')=>{const x=comicOf(id);return `<section class="block comic ${c}"><button class="pic" data-big="${id}" aria-label="만화 크게 보기"><img src="${x.src}" alt="${esc(x.alt)}"></button></section>`};
 const shot=(v,name)=>v.wait?`<p class="lost">${esc(v.title)} 영상을 준비하고 있습니다.</p>`:`<a class="pic" href="#${v.id}/play" aria-label="${esc(v.title)} 영상 보기"><img src="${v.poster}" alt=""><i>${icon('play')}</i><time>${stamp(v.len)}</time></a>${name?`<b><a href="#${v.id}/play">${esc(v.title)}</a></b>`:''}`;
 const reel=L=>L.length>1?`<section class="block reel many of${L.length}"><h3>${esc(deck.names.video)}<small>${L.length}편</small></h3><div>${L.map(v=>`<div>${shot(v,true)}</div>`).join('')}</div></section>`:`<section class="block reel"><h3>${esc(deck.names.video)}${L[0].wait?'':`<a href="${L[0].src}" download="${esc(saveAs(L[0]))}">${icon('down')}내려받기</a>`}</h3>${shot(L[0])}</section>`;
 // 목차 — 가운데 정봉이에서 장으로, 장에서 영상으로 가지가 뻗는다(하니 강의노트 첫 화면의 강의 지도)
@@ -113,10 +113,12 @@ function graph(){
  });
  return `<div class="graph"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><circle class="ring" cx="${cx}" cy="${cy}" r="92"/><circle class="ring" cx="${cx}" cy="${cy}" r="116"/>${lines}<g class="flow">${dots}</g></svg><a class="heart" href="#home" style="${pos([cx,cy])}" aria-label="첫 장"><img src="assets/img/pet-14.png" alt=""></a>${nodes}</div>`;
 }
+// 주석 — 그 장에만 붙는 풀이(content/deck.json 의 remarks) · 제목 옆 별표와 짝
+const remark=p=>{const r=deck.remarks?.[p.key];return r?`<p class="remark"><sup>*</sup><b>${esc(r[0])}</b> ${esc(r[1])}</p>`:''};
 const kinds={
  title:()=>`<div class="cover"><div class="plate"><h1>${esc(deck.title)}</h1><p>${esc(deck.subtitle)}</p><img src="assets/img/pet-00.png" alt=""></div><p class="by">${esc(deck.who)}</p><p class="date">${esc(deck.date)}</p></div>`,
  toc:graph,
- pair:p=>`<div class="pair ${p.films.length>1?'more':''}">${comic(p.comic)}${reel(p.films)}</div><p class="credit">${esc(deck.credit)}</p>`,
+ pair:p=>`<div class="pair ${p.films.length>1?'more':''}">${comic(p.comic)}${reel(p.films)}</div>${remark(p)}<p class="credit">${esc(deck.credit)}</p>`,
  solo:p=>`<div class="pair one">${comic(p.comic,'alone')}</div><p class="credit">${esc(deck.credit)}</p>`
 };
 const tabs=p=>p.sec&&p.key!=='end'&&pages.filter(q=>q.sec===p.sec).length>1?`<nav class="tabs" aria-label="이 장의 영상">${pages.filter(q=>q.sec===p.sec).map(q=>`<a href="#${q.key}"${q===p?' aria-current="true"':''}>${esc(q.title)}</a>`).join('')}</nav>`:p.key==='end'?`<button class="swap" data-do="all">${icon('table')}영상 모두 보기</button>`:'';
@@ -125,7 +127,7 @@ function slide(p){
  const n=pages.indexOf(p)+1,c=chapter(p.sec);
  return `<section class="slide k-${p.kind}" data-key="${p.key}" aria-label="${esc(p.title)}">
  <header><a class="now" href="#${c?c.key:'home'}">${esc(c?c.title:deck.note)}</a><nav aria-label="장">${chapters.map(x=>`<a href="#${x.key}"${c===x?' aria-current="true"':''}>${esc(x.title)}</a>`).join('')}</nav></header>
- ${p.kind==='title'?'':`<h2><span>${esc(p.title)}</span>${tabs(p)}</h2>`}
+ ${p.kind==='title'?'':`<h2><span>${esc(p.title)}${deck.remarks?.[p.key]?'<sup>*</sup>':''}</span>${tabs(p)}</h2>`}
  <div class="body">${kinds[p.kind](p)}</div>
  <div class="symbols"><a href="#home" title="처음 (Home)" aria-label="처음">${icon('first')}</a><button data-turn="-1" title="이전 (←)" aria-label="이전">${icon('prev')}</button><button data-turn="1" title="다음 (→)" aria-label="다음">${icon('next')}</button><a href="#toc" title="목차 (M)" aria-label="목차">${icon('list')}</a><button data-do="search" title="찾기 (/)" aria-label="찾기">${icon('search')}</button><button data-do="full" title="전체 화면 (F)" aria-label="전체 화면">${icon('full')}</button></div>
  <footer><span>${esc(deck.who)}</span><span>${esc(deck.note)}</span><span><em>${esc(deck.date)}</em><b>${n} / ${pages.length}</b></span></footer></section>`;

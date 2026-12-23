@@ -2,11 +2,11 @@ const BOOK={"comics":{
  "intro": [
   "학생: 전북대 통계학과 교수님들이 정봉이를 준비했다고?",
   "친구: 넌 아직도 정봉이 안 써?",
-  "친구: AI 비서 같은 거야, 이것저것 도와줘. 통계학과 학생은 공짜! 무제한!",
+  "친구: AI 에이전트야, 이것저것 도와줘. 통계학과 학생은 공짜! 무제한!",
   "학생: 정말? 어떻게 쓰는 건데??"
  ],
  "tutorial": [
-  "학생: 그냥 챗GPT로 되는 거 아니야?",
+  "학생: 켰다! 근데 그냥 챗GPT로 되는 거 아니야?",
   "정봉이: 저는 컴퓨터를 직접 조작해요!",
   "정봉이: 폴더 열고, 계산기도 꾹꾹!",
   "학생: 코덱스, 클로드코드에 더 가깝네!",
@@ -33,11 +33,11 @@ const BOOK={"comics":{
   "학생: 수업에서 배운 그대로네!"
  ],
  "jupyter": [
-  "학생: 설치가 너무 어려워…",
-  "정봉이: 학과 서버에서 켤게요!",
+  "학생: 설치가 너무 어려워… (R, Python, uv, Jupyter, RStudio 아이콘들이 학생을 괴롭힘)",
+  "정봉이: 착착 줄 서요! 학과 서버에 설치!",
   "학생: 벌써 다 깔았어?",
   "정봉이: 네, 여기 전용 링크예요!",
-  "학생: 무거운 계산은 서버가 다 하네!"
+  "학생: 무거운 계산은 학과 서버에서! 이건 덤!"
  ],
  "penguin": [
   "학생: 코드를 어떻게 짜지…",
@@ -60,7 +60,7 @@ const BOOK={"comics":{
  "note": "정봉이 강의노트",
  "who": "전북대학교 통계학과 교수진",
  "date": "2027년 1월",
- "credit": "만화: OpenAI 이미지 모델 gpt-image로 그림",
+ "credit": "위 이미지는 OpenAI 이미지 모델 gpt-image로 그림",
  "pages": [
   {
    "key": "home",
@@ -229,8 +229,13 @@ const BOOK={"comics":{
   }
  ],
  "names": {
-  "comic": "",
   "video": "시연"
+ },
+ "remarks": {
+  "concept": [
+   "챗GPT와 다른 점: 검색 증강 생성(RAG)",
+   "교수님 강의노트를 미리 절마다 나누어 정리해 두고, 질문이 오면 맞는 절을 찾아 읽은 뒤 그 내용으로 답합니다. 출처도 함께 알려 줍니다. 챗GPT에 그냥 물으면 이 강의노트가 아니라 일반 지식으로 답합니다."
+  ]
  }
 },"videos":[
  {
@@ -367,13 +372,13 @@ const BOOK={"comics":{
     "정봉이가 직접 누름"
    ],
    [
-    44.1,
+    45.4,
     "열린 글 확인"
    ]
   ],
   "src": "videos/browser.mp4",
   "poster": "assets/posters/browser.jpg",
-  "len": 51.3,
+  "len": 52.57,
   "size": [
    1280,
    912
@@ -624,4 +629,4 @@ const BOOK={"comics":{
   ],
   "made": "학습지원-펭귄판다스-효과견본1.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"3576452819","assets/comic/form.jpg":"1734208658","assets/comic/intro.jpg":"276326237","assets/comic/jupyter.jpg":"3901910721","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1276080270","assets/posters/browser.jpg":"1126178669","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"3939645811","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"251412334","videos/calc.mp4":"2004112996","videos/concept.mp4":"1695748972","videos/explorer.mp4":"4257212369","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"2080051190","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"3576452819","assets/comic/form.jpg":"1734208658","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1011169123","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"3939645811","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"4154759097","videos/calc.mp4":"2004112996","videos/concept.mp4":"1695748972","videos/explorer.mp4":"4257212369","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"2080051190","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
