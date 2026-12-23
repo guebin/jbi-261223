@@ -37,7 +37,7 @@ const BOOK={"comics":{
   "정봉이: 착착 줄 서요! 학과 서버에 설치!",
   "학생: 벌써 다 깔았어?",
   "정봉이: 네, 여기 전용 링크예요!",
-  "학생: 무거운 계산은 학과 서버에서! 이건 덤!"
+  "학생: 환경 세팅은 정봉이가! 나는 공부에 집중!"
  ],
  "penguin": [
   "학생: 코드를 어떻게 짜지…",
@@ -111,20 +111,24 @@ const BOOK={"comics":{
     "icon": "laptop",
     "leaves": {
      "explorer": [
-      196,
-      74
+      292,
+      66
      ],
      "calc": [
-      108,
-      128
+      186,
+      92
      ],
      "stock": [
-      84,
-      206
+      92,
+      156
      ],
      "browser": [
-      120,
-      284
+      84,
+      232
+     ],
+     "food": [
+      132,
+      306
      ]
     }
    },
@@ -214,7 +218,8 @@ const BOOK={"comics":{
     "explorer",
     "calc",
     "stock",
-    "browser"
+    "browser",
+    "food"
    ],
    "comic": "tutorial"
   },
@@ -235,6 +240,10 @@ const BOOK={"comics":{
   "concept": [
    "챗GPT와 다른 점: 검색 증강 생성(RAG)",
    "교수님 강의노트를 미리 절마다 나누어 정리해 두고, 질문이 오면 맞는 절을 찾아 읽은 뒤 그 내용으로 답합니다. 출처도 함께 알려 줍니다. 챗GPT에 그냥 물으면 이 강의노트가 아니라 일반 지식으로 답합니다."
+  ],
+  "lab": [
+   "덤으로 생기는 이득:",
+   "무거운 계산을 내 노트북이 아니라 학과 서버에서 할 수 있습니다."
   ]
  }
 },"videos":[
@@ -384,6 +393,46 @@ const BOOK={"comics":{
    912
   ],
   "made": "튜토리얼-브라우저-효과견본1.mp4"
+ },
+ {
+  "id": "food",
+  "sec": "tutorial",
+  "title": "맛집 찾고 지도 띄우기",
+  "say": [
+   "전주에 갈치조림 맛있는 곳 찾아줘",
+   "첫 번째 가게 지도 띄워줘"
+  ],
+  "check": "지도의 가게 이름과 영업시간이 답과 같은지",
+  "scenes": [
+   [
+    0.0,
+    "맛집 찾기"
+   ],
+   [
+    14.4,
+    "추천 받기"
+   ],
+   [
+    20.9,
+    "지도를 띄워 달라고 부탁"
+   ],
+   [
+    32.3,
+    "정봉이가 직접 띄움"
+   ],
+   [
+    40.1,
+    "가게 이름 맞춰 보기"
+   ]
+  ],
+  "src": "videos/food.mp4",
+  "poster": "assets/posters/food.jpg",
+  "len": 47.6,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "튜토리얼-맛집찾기-효과견본1.mp4"
  },
  {
   "id": "notice",
@@ -629,4 +678,4 @@ const BOOK={"comics":{
   ],
   "made": "학습지원-펭귄판다스-효과견본1.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"3576452819","assets/comic/form.jpg":"1734208658","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1011169123","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"3939645811","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"4154759097","videos/calc.mp4":"2004112996","videos/concept.mp4":"1695748972","videos/explorer.mp4":"4257212369","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"2080051190","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1734208658","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/food.jpg":"699359311","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"2626912410","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"4154759097","videos/calc.mp4":"2004112996","videos/concept.mp4":"2713516317","videos/explorer.mp4":"3438735762","videos/food.mp4":"337691110","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"3406302117","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
