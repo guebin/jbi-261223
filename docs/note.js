@@ -111,12 +111,20 @@ const BOOK={"comics":{
     "icon": "laptop",
     "leaves": {
      "explorer": [
-      128,
-      104
+      196,
+      74
      ],
      "calc": [
-      94,
-      190
+      108,
+      128
+     ],
+     "stock": [
+      84,
+      206
+     ],
+     "browser": [
+      120,
+      284
      ]
     }
    },
@@ -204,7 +212,9 @@ const BOOK={"comics":{
    "title": "정봉이 튜토리얼",
    "films": [
     "explorer",
-    "calc"
+    "calc",
+    "stock",
+    "browser"
    ],
    "comic": "tutorial"
   },
@@ -289,6 +299,86 @@ const BOOK={"comics":{
    912
   ],
   "made": "튜토리얼-계산기-효과견본1.mp4"
+ },
+ {
+  "id": "stock",
+  "sec": "tutorial",
+  "title": "주가 확인",
+  "say": [
+   "삼성전자 주가 알려줘",
+   "진짜 맞는지 증권 사이트 띄워줘"
+  ],
+  "check": "답에 적힌 날짜와 종가가 증권 사이트와 같은지",
+  "scenes": [
+   [
+    0.0,
+    "주가 묻기"
+   ],
+   [
+    12.1,
+    "답 받기"
+   ],
+   [
+    18.3,
+    "사이트를 띄워 달라고 부탁"
+   ],
+   [
+    31.5,
+    "정봉이가 직접 띄움"
+   ],
+   [
+    38.9,
+    "종가 맞춰 보기"
+   ]
+  ],
+  "src": "videos/stock.mp4",
+  "poster": "assets/posters/stock.jpg",
+  "len": 46.43,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "튜토리얼-주가확인-효과견본1.mp4"
+ },
+ {
+  "id": "browser",
+  "sec": "tutorial",
+  "title": "브라우저 조작",
+  "say": [
+   "전북대 통계학과 공지사항 띄워줘",
+   "지금 엣지 창에서 장학금 글 눌러줘"
+  ],
+  "check": "열린 글의 제목과 작성일이 원하던 글인지",
+  "scenes": [
+   [
+    0.0,
+    "게시판을 띄워 달라고 부탁"
+   ],
+   [
+    13.9,
+    "정봉이가 직접 띄움"
+   ],
+   [
+    20.9,
+    "글을 눌러 달라고 부탁"
+   ],
+   [
+    35.0,
+    "정봉이가 직접 누름"
+   ],
+   [
+    44.1,
+    "열린 글 확인"
+   ]
+  ],
+  "src": "videos/browser.mp4",
+  "poster": "assets/posters/browser.jpg",
+  "len": 51.3,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "튜토리얼-브라우저-효과견본1.mp4"
  },
  {
   "id": "notice",
@@ -534,4 +624,4 @@ const BOOK={"comics":{
   ],
   "made": "학습지원-펭귄판다스-효과견본1.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"3576452819","assets/comic/form.jpg":"1734208658","assets/comic/intro.jpg":"276326237","assets/comic/jupyter.jpg":"3901910721","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1276080270","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"3939645811","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","videos/calc.mp4":"2004112996","videos/concept.mp4":"1695748972","videos/explorer.mp4":"4257212369","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"2080051190","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"3576452819","assets/comic/form.jpg":"1734208658","assets/comic/intro.jpg":"276326237","assets/comic/jupyter.jpg":"3901910721","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1276080270","assets/posters/browser.jpg":"1126178669","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"3939645811","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"251412334","videos/calc.mp4":"2004112996","videos/concept.mp4":"1695748972","videos/explorer.mp4":"4257212369","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"2080051190","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
