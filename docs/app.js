@@ -80,7 +80,7 @@ const sceneList=v=>v.scenes.map(([s,t])=>`<button data-scene="${s}"><time>${stam
 function wire(root,t=0,auto=false){
  const v=$('video',root);if(!v)return;zoomable(v);
  const marks=$$('[data-scene]',root),go=$('[data-start]',root);
- const now=()=>{const m=marks.filter(b=>+b.dataset.scene<=v.currentTime+.05).pop();marks.forEach(b=>b.classList.toggle('on',b===m&&!!(v.currentTime||!v.paused)))};
+ const now=()=>{const m=marks.filter(b=>+b.dataset.scene<=v.currentTime+.05).pop();marks.forEach(b=>b.classList.toggle('on',b===m&&!!(v.currentTime||!v.paused)));for(const p of $$('[data-said]',root))p.hidden=+p.dataset.said>v.currentTime+.05};   // 둘째 말은 학생이 그 말을 할 때 나타난다
  v.ontimeupdate=now;v.onplay=()=>{if(go)go.hidden=true;now()};
  v.onerror=()=>{if(v.getAttribute('src')&&!$('.lost',root))v.parentElement.insertAdjacentHTML('afterend','<p class="lost">영상을 재생할 수 없습니다. 내려받아 보십시오.</p>')};
  if(go)go.onclick=()=>v.play().catch(()=>{});
@@ -160,7 +160,7 @@ function cinema(v,t=0){
  if(shown===v.id){const el=$('video',dialog);el.currentTime=t;el.play().catch(()=>{});return}
  const L=filmsOf(v.sec).filter(x=>!x.wait),i=L.indexOf(v),side=d=>L[(i+d+L.length)%L.length];
  open(chapter(v.sec).title+' · '+v.title,`<div class="film"><div class="view">${playerHtml(v,true)}</div><div class="side">
-  <section class="block red"><h3>학생이 한 말</h3><div>${v.say.map(x=>`<p class="say">“${esc(x)}”</p>`).join('')}</div></section>
+  <section class="block red"><h3>학생이 한 말</h3><div>${v.say.map((x,i)=>`<p class="say" data-said="${v.said?.[i]||0}"${v.said?.[i]?' hidden':''}>“${esc(x)}”</p>`).join('')}</div></section>
   <section class="block scenes"><h3>장면</h3><div>${sceneList(v)}</div></section></div></div>
   <div class="under"><span>${L.length===2?`<a href="#${side(1).id}/play">${esc(side(1).title)}${icon('next')}</a>`:L.length>1?`<a href="#${side(-1).id}/play">${icon('prev')}${esc(side(-1).title)}</a><a href="#${side(1).id}/play">${esc(side(1).title)}${icon('next')}</a>`:''}</span><a href="${v.src}" download="${esc(saveAs(v))}">${icon('down')}내려받기</a></div>`,'cinema');
  shown=v.id;wire(dialog,t,true);

@@ -19,12 +19,12 @@ const BOOK={"comics":{
   "학생: 마감은 원문도 확인!"
  ],
  "form": [
-  "학생: 신청서 좀 채워줘",
+  "학생: hwp 신청서 좀 채워줘",
   "학생: 자기소개서도!",
-  "정봉이: 이름, 학번, 자기소개서까지!",
+  "정봉이: 이름, 학번, 자기소개서까지 hwp 칸에 쏙쏙!",
   "정봉이: 생일이랑 연락처는 비워 뒀어요",
   "학생: 둘 다 알려줄게!",
-  "정봉이: 마저 채웠어요!"
+  "정봉이: hwp로 완성!"
  ],
  "concept": [
   "학생: 이 개념이 뭐야?",
@@ -245,6 +245,10 @@ const BOOK={"comics":{
   "lab": [
    "덤으로 생기는 이득:",
    "무거운 계산을 내 노트북이 아니라 학과 서버에서 할 수 있습니다."
+  ],
+  "form": [
+   "한글(hwp) 파일을 그대로 씁니다.",
+   "정봉이가 hwp 서식의 표에서 알맞은 칸을 찾아 써넣고, 같은 모양의 hwp 파일로 저장합니다."
   ]
  },
  "start": {
@@ -292,6 +296,10 @@ const BOOK={"comics":{
     29.0,
     "파일 이름 맞춰 보기"
    ]
+  ],
+  "said": [
+   0.0,
+   18.5
   ],
   "src": "videos/explorer.mp4",
   "poster": "assets/posters/explorer.jpg",
@@ -364,6 +372,10 @@ const BOOK={"comics":{
     "종가 맞춰 보기"
    ]
   ],
+  "said": [
+   0.0,
+   18.3
+  ],
   "src": "videos/stock.mp4",
   "poster": "assets/posters/stock.jpg",
   "len": 46.43,
@@ -404,6 +416,10 @@ const BOOK={"comics":{
     "열린 글 확인"
    ]
   ],
+  "said": [
+   0.0,
+   20.9
+  ],
   "src": "videos/browser.mp4",
   "poster": "assets/posters/browser.jpg",
   "len": 52.57,
@@ -443,6 +459,10 @@ const BOOK={"comics":{
     40.1,
     "가게 이름 맞춰 보기"
    ]
+  ],
+  "said": [
+   0.0,
+   20.9
   ],
   "src": "videos/food.mp4",
   "poster": "assets/posters/food.jpg",
@@ -499,7 +519,7 @@ const BOOK={"comics":{
  {
   "id": "form",
   "sec": "work",
-  "title": "서식 채우기",
+  "title": "hwp 서식 채우기",
   "say": [
    "다운로드에 있는 운해장학금 신청지원서에 내 정보 채워줘. 이름 홍길동, 학번 202699999. 자기소개서도 대충 써줘. 통계학과 2학년이고 데이터 분석을 좋아해",
    "생년월일 2006년 3월 2일, 휴대폰 010-0000-0000, 이메일 gildong@example.com, 1학기 평점 4.1이야. 마저 채워줘"
@@ -534,6 +554,10 @@ const BOOK={"comics":{
     67.6,
     "마저 채움"
    ]
+  ],
+  "said": [
+   0.0,
+   52.3
   ],
   "src": "videos/form.mp4",
   "poster": "assets/posters/form.jpg",
@@ -688,6 +712,10 @@ const BOOK={"comics":{
     "숫자와 그래프"
    ]
   ],
+  "said": [
+   0.0,
+   34.4
+  ],
   "src": "videos/penguin.mp4",
   "poster": "assets/posters/penguin.jpg",
   "len": 111.77,
@@ -697,4 +725,4 @@ const BOOK={"comics":{
   ],
   "made": "학습지원-펭귄판다스-효과견본1.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1734208658","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/food.jpg":"699359311","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"2626912410","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"4154759097","videos/calc.mp4":"2004112996","videos/concept.mp4":"2713516317","videos/explorer.mp4":"3438735762","videos/food.mp4":"337691110","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"3406302117","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/food.jpg":"699359311","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"2626912410","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"4154759097","videos/calc.mp4":"2004112996","videos/concept.mp4":"2713516317","videos/explorer.mp4":"3438735762","videos/food.mp4":"337691110","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"1856673298","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
