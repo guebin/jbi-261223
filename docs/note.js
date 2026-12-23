@@ -328,17 +328,17 @@ const BOOK={"comics":{
     "평균 부탁"
    ],
    [
-    14.3,
+    15.4,
     "단추를 차례로 누름"
    ],
    [
-    25.5,
+    27.2,
     "값 확인"
    ]
   ],
   "src": "videos/calc.mp4",
   "poster": "assets/posters/calc.jpg",
-  "len": 32.8,
+  "len": 33.7,
   "size": [
    1280,
    912
@@ -441,36 +441,44 @@ const BOOK={"comics":{
    "전주에 갈치조림 맛있는 곳 찾아줘",
    "첫 번째 가게 지도 띄워줘"
   ],
-  "check": "지도의 가게 이름과 영업시간이 답과 같은지",
+  "check": "지도의 가게 이름, 별점, 리뷰 수가 답과 같은지",
   "scenes": [
    [
     0.0,
     "맛집 찾기"
    ],
    [
-    14.4,
+    14.7,
     "추천 받기"
    ],
    [
-    20.9,
+    17.7,
+    "추천 목록 보기"
+   ],
+   [
+    22.1,
+    "첫 번째 가게 확인"
+   ],
+   [
+    26.6,
     "지도를 띄워 달라고 부탁"
    ],
    [
-    32.3,
+    37.6,
     "정봉이가 직접 띄움"
    ],
    [
-    40.1,
-    "가게 이름 맞춰 보기"
+    45.4,
+    "지도와 맞춰 보기"
    ]
   ],
   "said": [
    0.0,
-   20.9
+   26.6
   ],
   "src": "videos/food.mp4",
   "poster": "assets/posters/food.jpg",
-  "len": 47.6,
+  "len": 53.57,
   "size": [
    1280,
    912
@@ -689,7 +697,7 @@ const BOOK={"comics":{
    "여기에 펭귄 데이터 받아줘",
    "판다스로 읽어서 종별 평균 체중 비교해줘"
   ],
-  "check": "모두 실행을 눌러 숫자와 그래프를 직접 보기",
+  "check": "정봉이가 쓴 코드를 한 줄씩 읽고, 직접 고쳐 다시 실행해 보기",
   "scenes": [
    [
     0.0,
@@ -704,8 +712,8 @@ const BOOK={"comics":{
     "비교 부탁"
    ],
    [
-    58.1,
-    "노트북이 생김"
+    64.7,
+    "초안 코드 읽기"
    ],
    [
     72.8,
@@ -714,6 +722,10 @@ const BOOK={"comics":{
    [
     83.8,
     "숫자와 그래프"
+   ],
+   [
+    99.8,
+    "직접 고쳐 볼 차례"
    ]
   ],
   "said": [
@@ -729,4 +741,4 @@ const BOOK={"comics":{
   ],
   "made": "학습지원-펭귄판다스-효과견본1.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3211466057","assets/posters/explorer.jpg":"86803725","assets/posters/food.jpg":"699359311","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"2626912410","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"1673806289","videos/calc.mp4":"2004112996","videos/concept.mp4":"3809946286","videos/explorer.mp4":"4179206789","videos/food.mp4":"337691110","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"4279155304","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"4089255714","assets/posters/calc.jpg":"2892716810","assets/posters/concept.jpg":"3211466057","assets/posters/explorer.jpg":"86803725","assets/posters/food.jpg":"2480815040","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"2626912410","assets/posters/penguin.jpg":"3162896989","assets/posters/rstudio.jpg":"3553815371","assets/posters/stock.jpg":"1392123136","videos/browser.mp4":"1673806289","videos/calc.mp4":"3546915162","videos/concept.mp4":"3809946286","videos/explorer.mp4":"4179206789","videos/food.mp4":"2965888664","videos/form.mp4":"2428375701","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"4279155304","videos/penguin.mp4":"2255843444","videos/rstudio.mp4":"3562580651","videos/stock.mp4":"3813560989"}};
