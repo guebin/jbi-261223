@@ -1,0 +1,537 @@
+const BOOK={"comics":{
+ "intro": [
+  "학생: 전북대 통계학과 교수님들이 정봉이를 준비했다고?",
+  "친구: 넌 아직도 정봉이 안 써?",
+  "친구: AI 비서 같은 거야, 이것저것 도와줘. 통계학과 학생은 공짜! 무제한!",
+  "학생: 정말? 어떻게 쓰는 건데??"
+ ],
+ "tutorial": [
+  "학생: 그냥 챗GPT로 되는 거 아니야?",
+  "정봉이: 저는 컴퓨터를 직접 조작해요!",
+  "정봉이: 폴더 열고, 계산기도 꾹꾹!",
+  "학생: 코덱스, 클로드코드에 더 가깝네!",
+  "정봉이: 맞아요!"
+ ],
+ "notice": [
+  "학생: 공지가 너무 많아…",
+  "정봉이: 첨부 파일도 읽었어요",
+  "정봉이: 마감 순서로 정리!",
+  "학생: 마감은 원문도 확인!"
+ ],
+ "form": [
+  "학생: 신청서 좀 채워줘",
+  "학생: 자기소개서도!",
+  "정봉이: 이름, 학번, 자기소개서까지!",
+  "정봉이: 생일이랑 연락처는 비워 뒀어요",
+  "학생: 둘 다 알려줄게!",
+  "정봉이: 마저 채웠어요!"
+ ],
+ "concept": [
+  "학생: 이 개념이 뭐야?",
+  "정봉이: 강의노트 찾아볼게요",
+  "정봉이: 교수님 노트 여기 있어요!",
+  "학생: 수업에서 배운 그대로네!"
+ ],
+ "jupyter": [
+  "학생: 설치가 너무 어려워…",
+  "정봉이: 학과 서버에서 켤게요!",
+  "학생: 벌써 다 깔았어?",
+  "정봉이: 네, 여기 전용 링크예요!",
+  "학생: 무거운 계산은 서버가 다 하네!"
+ ],
+ "penguin": [
+  "학생: 코드를 어떻게 짜지…",
+  "학생: 종별 평균 비교해줘",
+  "정봉이: 말로만 하세요!",
+  "정봉이: 코드는 제가 쓸게요",
+  "학생: 누르니까 그래프까지!"
+ ],
+ "end": [
+  "학생: 부탁해!",
+  "정봉이: 초안이에요!",
+  "학생: 여긴 고칠게",
+  "학생: 다 했다!",
+  "정봉이: 같이 가요!",
+  "학생: 너 아직도 정봉이 안 써?"
+ ]
+},"deck":{
+ "title": "정봉이",
+ "subtitle": "내 컴퓨터에 사는 대학 친구",
+ "note": "정봉이 강의노트",
+ "who": "전북대학교 통계학과 교수진",
+ "date": "2027년 1월",
+ "credit": "만화: OpenAI 이미지 모델 gpt-image로 그림",
+ "pages": [
+  {
+   "key": "home",
+   "kind": "title",
+   "title": "정봉이"
+  },
+  {
+   "key": "toc",
+   "kind": "toc",
+   "title": "목차"
+  },
+  {
+   "key": "intro",
+   "kind": "solo",
+   "title": "들어가며",
+   "sec": "opening",
+   "comic": "intro"
+  },
+  {
+   "key": "end",
+   "kind": "solo",
+   "title": "맺으며",
+   "comic": "end",
+   "sec": "end"
+  }
+ ],
+ "graph": {
+  "center": [
+   500,
+   300
+  ],
+  "hubs": [
+   {
+    "key": "opening",
+    "at": [
+     500,
+     92
+    ],
+    "icon": "spark",
+    "leaves": {}
+   },
+   {
+    "key": "tutorial",
+    "at": [
+     250,
+     196
+    ],
+    "icon": "laptop",
+    "leaves": {
+     "explorer": [
+      128,
+      104
+     ],
+     "calc": [
+      94,
+      190
+     ]
+    }
+   },
+   {
+    "key": "work",
+    "at": [
+     750,
+     196
+    ],
+    "icon": "paper",
+    "leaves": {
+     "notice": [
+      872,
+      104
+     ],
+     "form": [
+      906,
+      190
+     ]
+    }
+   },
+   {
+    "key": "study",
+    "at": [
+     742,
+     432
+    ],
+    "icon": "book",
+    "leaves": {
+     "concept": [
+      880,
+      344
+     ],
+     "lab": [
+      872,
+      432
+     ],
+     "penguin": [
+      872,
+      520
+     ]
+    }
+   },
+   {
+    "key": "end",
+    "at": [
+     262,
+     440
+    ],
+    "icon": "flag",
+    "leaves": {
+     "all": [
+      132,
+      492
+     ]
+    }
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "key": "opening",
+   "title": "들어가며"
+  },
+  {
+   "key": "tutorial",
+   "title": "정봉이 튜토리얼"
+  },
+  {
+   "key": "work",
+   "title": "일반업무"
+  },
+  {
+   "key": "study",
+   "title": "학습지원"
+  },
+  {
+   "key": "end",
+   "title": "맺으며"
+  }
+ ],
+ "together": [
+  {
+   "key": "tutorial",
+   "title": "정봉이 튜토리얼",
+   "films": [
+    "explorer",
+    "calc"
+   ],
+   "comic": "tutorial"
+  },
+  {
+   "key": "lab",
+   "title": "주피터 · RStudio 켜기",
+   "films": [
+    "jupyter",
+    "rstudio"
+   ],
+   "comic": "jupyter"
+  }
+ ],
+ "names": {
+  "comic": "",
+  "video": "시연"
+ }
+},"videos":[
+ {
+  "id": "explorer",
+  "sec": "tutorial",
+  "title": "탐색기 열기",
+  "say": [
+   "탐색기로 다운로드 폴더 열어줘",
+   "거기 무슨 파일 있어?"
+  ],
+  "check": "정봉이가 말한 파일 셋이 탐색기 목록과 같은지",
+  "scenes": [
+   [
+    0.0,
+    "폴더 열기 부탁"
+   ],
+   [
+    14.9,
+    "폴더가 열림"
+   ],
+   [
+    18.5,
+    "이어서 묻기"
+   ],
+   [
+    29.0,
+    "파일 이름 맞춰 보기"
+   ]
+  ],
+  "src": "videos/explorer.mp4",
+  "poster": "assets/posters/explorer.jpg",
+  "len": 35.8,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "튜토리얼-탐색기-효과견본1.mp4"
+ },
+ {
+  "id": "calc",
+  "sec": "tutorial",
+  "title": "계산기 쓰기",
+  "say": [
+   "계산기 켜서 82, 91, 77 평균 계산해줘"
+  ],
+  "check": "계산기에 뜬 값과 정봉이 답이 같은지",
+  "scenes": [
+   [
+    0.0,
+    "평균 부탁"
+   ],
+   [
+    14.3,
+    "단추를 차례로 누름"
+   ],
+   [
+    25.5,
+    "값 확인"
+   ]
+  ],
+  "src": "videos/calc.mp4",
+  "poster": "assets/posters/calc.jpg",
+  "len": 32.8,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "튜토리얼-계산기-효과견본1.mp4"
+ },
+ {
+  "id": "notice",
+  "sec": "work",
+  "title": "공지 정리",
+  "say": [
+   "전북대 통계학과 공지사항 정리해줘"
+  ],
+  "check": "마감 날짜가 게시판 원문과 같은지",
+  "scenes": [
+   [
+    0.0,
+    "정리 부탁"
+   ],
+   [
+    11.5,
+    "결과 폴더가 생김"
+   ],
+   [
+    15.0,
+    "공지 20건 읽기"
+   ],
+   [
+    29.2,
+    "정리한 공지 열림"
+   ],
+   [
+    37.6,
+    "게시판과 맞춰 보기"
+   ],
+   [
+    60.8,
+    "마감 둘 확인"
+   ]
+  ],
+  "src": "videos/notice.mp4",
+  "poster": "assets/posters/notice.jpg",
+  "len": 77.23,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "일반업무-공지정리-효과견본1.mp4"
+ },
+ {
+  "id": "form",
+  "sec": "work",
+  "title": "서식 채우기",
+  "say": [
+   "다운로드에 있는 운해장학금 신청지원서에 내 정보 채워줘. 이름 홍길동, 학번 202699999. 자기소개서도 대충 써줘. 통계학과 2학년이고 데이터 분석을 좋아해",
+   "생년월일 2006년 3월 2일, 휴대폰 010-0000-0000, 이메일 gildong@example.com, 1학기 평점 4.1이야. 마저 채워줘"
+  ],
+  "check": "채운 값이 맞는지 보고, 자기소개서는 본인 이야기로 고치기",
+  "scenes": [
+   [
+    0.0,
+    "채워 달라고 부탁"
+   ],
+   [
+    15.3,
+    "제 칸에 채움"
+   ],
+   [
+    23.5,
+    "자기소개서 초안"
+   ],
+   [
+    36.3,
+    "원본과 나란히 보기"
+   ],
+   [
+    46.9,
+    "비워 둔 칸 알림"
+   ],
+   [
+    52.3,
+    "빈칸 정보를 알려 줌"
+   ],
+   [
+    67.6,
+    "마저 채움"
+   ]
+  ],
+  "src": "videos/form.mp4",
+  "poster": "assets/posters/form.jpg",
+  "len": 78.6,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "일반업무-서식채우기-효과견본1.mp4"
+ },
+ {
+  "id": "concept",
+  "sec": "study",
+  "title": "개념 묻기",
+  "say": [
+   "랜덤 샘플이 뭐야?"
+  ],
+  "check": "강의노트의 그 쪽을 펼쳐 정의와 기호가 같은지",
+  "scenes": [
+   [
+    0.0,
+    "개념 묻기"
+   ],
+   [
+    7.5,
+    "강의노트에서 찾음"
+   ],
+   [
+    11.3,
+    "정의와 기호로 답함"
+   ],
+   [
+    16.7,
+    "노트와 맞춰 보기"
+   ],
+   [
+    25.7,
+    "ChatGPT에 같은 질문"
+   ]
+  ],
+  "src": "videos/concept.mp4",
+  "poster": "assets/posters/concept.jpg",
+  "len": 45.3,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "학습지원-개념묻기-효과견본1.mp4"
+ },
+ {
+  "id": "jupyter",
+  "sec": "study",
+  "title": "주피터 켜기",
+  "say": [
+   "pandas랑 matplotlib 되는 주피터 띄워줘"
+  ],
+  "check": "설치 없이 바로 열리는지",
+  "scenes": [
+   [
+    0.0,
+    "주피터 부탁"
+   ],
+   [
+    16.3,
+    "링크 받기"
+   ],
+   [
+    21.5,
+    "누르면 열림"
+   ],
+   [
+    24.1,
+    "학과 서버에서 돌아감"
+   ]
+  ],
+  "src": "videos/jupyter.mp4",
+  "poster": "assets/posters/jupyter.jpg",
+  "len": 35.1,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "학습지원-주피터켜기-효과견본1.mp4"
+ },
+ {
+  "id": "rstudio",
+  "sec": "study",
+  "title": "RStudio 켜기",
+  "say": [
+   "RStudio 띄워줘"
+  ],
+  "check": "로그인 없이 바로 열리는지",
+  "scenes": [
+   [
+    0.0,
+    "RStudio 부탁"
+   ],
+   [
+    11.6,
+    "링크 받기"
+   ],
+   [
+    17.1,
+    "누르면 열림"
+   ],
+   [
+    21.3,
+    "학과 서버에서 돌아감"
+   ]
+  ],
+  "src": "videos/rstudio.mp4",
+  "poster": "assets/posters/rstudio.jpg",
+  "len": 32.3,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "학습지원-RStudio켜기-효과견본1.mp4"
+ },
+ {
+  "id": "penguin",
+  "sec": "study",
+  "title": "코딩 지원",
+  "say": [
+   "여기에 펭귄 데이터 받아줘",
+   "판다스로 읽어서 종별 평균 체중 비교해줘"
+  ],
+  "check": "모두 실행을 눌러 숫자와 그래프를 직접 보기",
+  "scenes": [
+   [
+    0.0,
+    "데이터 받기"
+   ],
+   [
+    27.9,
+    "표로 보기"
+   ],
+   [
+    34.4,
+    "비교 부탁"
+   ],
+   [
+    58.1,
+    "노트북이 생김"
+   ],
+   [
+    72.8,
+    "모두 실행"
+   ],
+   [
+    83.8,
+    "숫자와 그래프"
+   ]
+  ],
+  "src": "videos/penguin.mp4",
+  "poster": "assets/posters/penguin.jpg",
+  "len": 111.77,
+  "size": [
+   1280,
+   912
+  ],
+  "made": "학습지원-펭귄판다스-효과견본1.mp4"
+ }
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"3576452819","assets/comic/form.jpg":"1734208658","assets/comic/intro.jpg":"276326237","assets/comic/jupyter.jpg":"3901910721","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"3496798923","assets/comic/tutorial.jpg":"1276080270","assets/posters/calc.jpg":"526047679","assets/posters/concept.jpg":"3930840089","assets/posters/explorer.jpg":"835734569","assets/posters/form.jpg":"4009943876","assets/posters/jupyter.jpg":"4180449038","assets/posters/notice.jpg":"3939645811","assets/posters/penguin.jpg":"1181586038","assets/posters/rstudio.jpg":"3553815371","videos/calc.mp4":"2004112996","videos/concept.mp4":"1695748972","videos/explorer.mp4":"4257212369","videos/form.mp4":"1331640176","videos/jupyter.mp4":"3787682466","videos/notice.mp4":"2080051190","videos/penguin.mp4":"1238251483","videos/rstudio.mp4":"3562580651"}};
