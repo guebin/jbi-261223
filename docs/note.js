@@ -290,7 +290,7 @@ const BOOK={"comics":{
    ],
    [
     29.0,
-    "파일 이름 맞춰 보기"
+    "파일 이름 확인"
    ]
   ],
   "said": [
@@ -317,11 +317,11 @@ const BOOK={"comics":{
   "scenes": [
    [
     0.0,
-    "평균 부탁"
+    "평균 계산 부탁"
    ],
    [
     15.4,
-    "단추를 차례로 누름"
+    "버튼을 차례로 누름"
    ],
    [
     27.2,
@@ -365,7 +365,7 @@ const BOOK={"comics":{
    ],
    [
     38.9,
-    "종가 맞춰 보기"
+    "종가 확인"
    ]
   ],
   "said": [
@@ -461,7 +461,7 @@ const BOOK={"comics":{
    ],
    [
     45.4,
-    "지도와 맞춰 보기"
+    "지도에서 확인"
    ]
   ],
   "said": [
@@ -504,7 +504,7 @@ const BOOK={"comics":{
    ],
    [
     37.6,
-    "게시판과 맞춰 보기"
+    "게시판과 비교"
    ],
    [
     60.8,
@@ -540,7 +540,7 @@ const BOOK={"comics":{
    ],
    [
     15.3,
-    "제 칸에 채움"
+    "알맞은 칸에 채움"
    ],
    [
     23.5,
@@ -599,7 +599,7 @@ const BOOK={"comics":{
    ],
    [
     16.7,
-    "노트와 맞춰 보기"
+    "강의노트와 비교"
    ],
    [
     25.7,
@@ -607,21 +607,17 @@ const BOOK={"comics":{
    ],
    [
     37.5,
-    "두 답을 견줌"
-   ],
-   [
-    45.0,
-    "정봉이가 더 잘 맞음"
+    "두 답 비교"
    ]
   ],
   "src": "videos/concept.mp4",
   "poster": "assets/posters/concept.jpg",
-  "len": 51.97,
+  "len": 44.97,
   "size": [
    1280,
    912
   ],
-  "made": "학습지원-개념묻기-효과견본1.mp4"
+  "made": "concept_0449.mp4"
  },
  {
   "id": "jupyter",
@@ -650,7 +646,7 @@ const BOOK={"comics":{
    ],
    [
     29.1,
-    "불러와 보기"
+    "패키지 불러오기"
    ],
    [
     40.1,
@@ -707,56 +703,50 @@ const BOOK={"comics":{
   "title": "코딩 지원",
   "say": [
    "여기에 펭귄 데이터 받아줘",
-   "판다스로 읽어서 종별 평균 체중 비교해줘",
-   "평균 구하는 줄 설명해줘"
+   "판다스로 읽어서 종별 평균 체중 비교해줘"
   ],
-  "check": "고친 줄과 바뀐 숫자가 맞는지 직접 보기",
+  "check": "정봉이가 쓴 코드를 한 줄씩 읽고, 직접 고쳐 다시 실행해 보기",
   "scenes": [
    [
     0.0,
     "데이터 받기"
    ],
    [
-    23.2,
+    27.9,
+    "표로 보기"
+   ],
+   [
+    34.4,
     "비교 부탁"
    ],
    [
-    43.0,
+    64.7,
     "초안 코드 읽기"
    ],
    [
-    50.6,
+    72.8,
     "모두 실행"
    ],
    [
-    68.5,
-    "코드 설명 부탁"
+    83.8,
+    "숫자와 그래프"
    ],
    [
-    75.3,
-    "한 줄을 풀어서 설명"
-   ],
-   [
-    92.8,
-    "직접 고쳐 보기"
-   ],
-   [
-    100.7,
-    "바뀐 숫자 확인"
+    99.8,
+    "직접 고쳐 볼 차례"
    ]
   ],
   "said": [
    0.0,
-   23.2,
-   68.5
+   34.4
   ],
   "src": "videos/penguin.mp4",
   "poster": "assets/posters/penguin.jpg",
-  "len": 108.9,
+  "len": 111.77,
   "size": [
    1280,
    912
   ],
-  "made": "학습지원-펭귄판다스-효과견본1.mp4"
+  "made": "penguin_1736.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"3078905548","assets/posters/browser.jpg":"1419170767","assets/posters/calc.jpg":"1177729439","assets/posters/concept.jpg":"2803226070","assets/posters/explorer.jpg":"682076023","assets/posters/food.jpg":"2192173455","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"2190736323","assets/posters/notice.jpg":"2491323681","assets/posters/penguin.jpg":"3248970221","assets/posters/rstudio.jpg":"1068419860","assets/posters/stock.jpg":"3665190664","videos/browser.mp4":"1480587844","videos/calc.mp4":"3720439554","videos/concept.mp4":"842451949","videos/explorer.mp4":"3286283663","videos/food.mp4":"361389099","videos/form.mp4":"503763793","videos/jupyter.mp4":"3804795747","videos/notice.mp4":"1512310031","videos/penguin.mp4":"3728548268","videos/rstudio.mp4":"3612130938","videos/stock.mp4":"3371520538"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"3078905548","assets/posters/browser.jpg":"1419170767","assets/posters/calc.jpg":"1177729439","assets/posters/concept.jpg":"2380735682","assets/posters/explorer.jpg":"682076023","assets/posters/food.jpg":"2192173455","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"2190736323","assets/posters/notice.jpg":"2491323681","assets/posters/penguin.jpg":"3162896989","assets/posters/rstudio.jpg":"1068419860","assets/posters/stock.jpg":"3665190664","videos/browser.mp4":"1480587844","videos/calc.mp4":"3720439554","videos/concept.mp4":"3172964370","videos/explorer.mp4":"3286283663","videos/food.mp4":"361389099","videos/form.mp4":"503763793","videos/jupyter.mp4":"3804795747","videos/notice.mp4":"1512310031","videos/penguin.mp4":"2255843444","videos/rstudio.mp4":"3612130938","videos/stock.mp4":"3371520538"}};
