@@ -6,7 +6,7 @@ const BOOK={"comics":{
   "학생: 정말? 어떻게 쓰는 건데??"
  ],
  "tutorial": [
-  "학생: 켰다! 근데 그냥 챗GPT로 되는 거 아니야?",
+  "학생: 이거 챗GPT랑 뭐가 달라?",
   "정봉이: 저는 컴퓨터를 직접 조작해요!",
   "정봉이: 폴더 열고, 계산기도 꾹꾹!",
   "학생: 코덱스, 클로드코드에 더 가깝네!",
@@ -238,21 +238,13 @@ const BOOK={"comics":{
  },
  "remarks": {
   "concept": [
-   "챗GPT와 다른 점: 통계학과 교수진이 엄선한 방대한 강의노트가 미리 들어 있습니다.",
-   "질문이 오면 맞는 절을 찾아 읽고 그 내용으로 답하며, 출처도 알려 줍니다.",
-   "이런 방식을 검색 증강 생성(RAG, retrieval-augmented generation)이라고 합니다."
+   "챗GPT와 다른 점: 통계학과 교수진이 엄선한 방대한 강의노트가 미리 들어 있습니다."
   ],
   "lab": [
-   "덤으로 생기는 이득:",
-   "무거운 계산을 내 노트북이 아니라 학과 서버에서 할 수 있습니다."
+   "무거운 계산도 내 노트북이 아니라 학과 서버에서 할 수 있습니다."
   ],
   "form": [
-   "한글(hwp) 파일을 그대로 씁니다.",
-   "정봉이가 hwp 서식의 표에서 알맞은 칸을 찾아 써넣고, 같은 모양의 hwp 파일로 저장합니다."
-  ],
-  "penguin": [
-   "코드 공부는 직접 해야 합니다.",
-   "정봉이가 쓴 초안을 한 줄씩 읽고, 고치고, 다시 실행해 보세요. 모르는 줄은 정봉이에게 물어보면 설명해 줍니다."
+   "한글(hwp) 서식에서 알맞은 칸을 찾아 그대로 채워 줍니다."
   ]
  },
  "start": {
@@ -516,12 +508,16 @@ const BOOK={"comics":{
    ],
    [
     60.8,
-    "마감 둘 확인"
+    "마감 날짜가 둘"
+   ],
+   [
+    66.8,
+    "원문에서 확인"
    ]
   ],
   "src": "videos/notice.mp4",
   "poster": "assets/posters/notice.jpg",
-  "len": 77.23,
+  "len": 79.33,
   "size": [
    1280,
    912
@@ -703,50 +699,56 @@ const BOOK={"comics":{
   "title": "코딩 지원",
   "say": [
    "여기에 펭귄 데이터 받아줘",
-   "판다스로 읽어서 종별 평균 체중 비교해줘"
+   "판다스로 읽어서 종별 평균 체중 비교해줘",
+   "평균 구하는 줄 설명해줘"
   ],
-  "check": "정봉이가 쓴 코드를 한 줄씩 읽고, 직접 고쳐 다시 실행해 보기",
+  "check": "고친 줄과 바뀐 숫자가 맞는지 직접 보기",
   "scenes": [
    [
     0.0,
     "데이터 받기"
    ],
    [
-    27.9,
-    "표로 보기"
-   ],
-   [
-    34.4,
+    23.2,
     "비교 부탁"
    ],
    [
-    64.7,
+    43.0,
     "초안 코드 읽기"
    ],
    [
-    72.8,
+    50.6,
     "모두 실행"
    ],
    [
-    83.8,
-    "숫자와 그래프"
+    68.5,
+    "코드 설명 부탁"
    ],
    [
-    99.8,
-    "직접 고쳐 볼 차례"
+    75.3,
+    "한 줄을 풀어서 설명"
+   ],
+   [
+    92.8,
+    "직접 고쳐 보기"
+   ],
+   [
+    100.7,
+    "바뀐 숫자 확인"
    ]
   ],
   "said": [
    0.0,
-   34.4
+   23.2,
+   68.5
   ],
   "src": "videos/penguin.mp4",
   "poster": "assets/posters/penguin.jpg",
-  "len": 111.77,
+  "len": 108.9,
   "size": [
    1280,
    912
   ],
   "made": "학습지원-펭귄판다스-효과견본1.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"1651986873","assets/posters/browser.jpg":"1576088650","assets/posters/calc.jpg":"1415902560","assets/posters/concept.jpg":"3121481939","assets/posters/explorer.jpg":"682076023","assets/posters/food.jpg":"2199043360","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"2190736323","assets/posters/notice.jpg":"1511104486","assets/posters/penguin.jpg":"3162896989","assets/posters/rstudio.jpg":"2462497364","assets/posters/stock.jpg":"1157196229","videos/browser.mp4":"3657650556","videos/calc.mp4":"551367189","videos/concept.mp4":"1900023443","videos/explorer.mp4":"2518581343","videos/food.mp4":"1261977576","videos/form.mp4":"3816272128","videos/jupyter.mp4":"922766347","videos/notice.mp4":"3175517551","videos/penguin.mp4":"2255843444","videos/rstudio.mp4":"2383866430","videos/stock.mp4":"33058533"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"3078905548","assets/posters/browser.jpg":"1576088650","assets/posters/calc.jpg":"1415902560","assets/posters/concept.jpg":"3121481939","assets/posters/explorer.jpg":"682076023","assets/posters/food.jpg":"2199043360","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"2190736323","assets/posters/notice.jpg":"1014695754","assets/posters/penguin.jpg":"3248970221","assets/posters/rstudio.jpg":"2462497364","assets/posters/stock.jpg":"1157196229","videos/browser.mp4":"3657650556","videos/calc.mp4":"551367189","videos/concept.mp4":"1900023443","videos/explorer.mp4":"2518581343","videos/food.mp4":"1261977576","videos/form.mp4":"3816272128","videos/jupyter.mp4":"922766347","videos/notice.mp4":"2336424808","videos/penguin.mp4":"1239709055","videos/rstudio.mp4":"2383866430","videos/stock.mp4":"33058533"}};
