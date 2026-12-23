@@ -1,4 +1,4 @@
-# 정봉이 강의노트
+# 정봉이 소개
 
 **보기: https://guebin.github.io/jbi-261223/**
 

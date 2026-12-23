@@ -58,7 +58,7 @@ const BOOK={"comics":{
 },"deck":{
  "title": "정봉이",
  "subtitle": "내 컴퓨터에 사는 대학 친구",
- "note": "정봉이 강의노트",
+ "note": "정봉이 소개",
  "who": "전북대학교 통계학과 교수진",
  "date": "2027년 1월",
  "credit": "위 이미지는 OpenAI 이미지 모델 gpt-image로 그림",
