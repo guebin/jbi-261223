@@ -116,7 +116,7 @@ function graph(){
 // 주석 — 그 장에만 붙는 풀이(content/deck.json 의 remarks) · 제목 옆 별표와 짝
 const remark=p=>{const r=deck.remarks?.[p.key];return r?`<p class="remark"><sup>*</sup><b>${esc(r[0])}</b> ${r.slice(1).map(esc).join('<br>')}</p>`:''};
 // 맺으며 오른쪽 — 계정 요청 · 내려받기(content/deck.json 의 start). 주소가 아직 없으면 «준비 중»으로 보인다
-const begin=()=>{const s=deck.start;if(!s)return '';const at=s.mail[1],real=!/^x+@/i.test(at);
+const begin=()=>{const s=deck.start;if(!s)return '';const at=s.mail[1],real=!/^(x+|undefined)@/i.test(at);
  return `<section class="block begin"><h3>${esc(s.title)}</h3><div><img src="assets/img/pet-14.png" alt=""><h4>${esc(s.mail[0])}</h4><p class="at">${real?`<a href="mailto:${esc(at)}">${esc(at)}</a>`:esc(at)}</p><h4>${esc(s.get)}</h4><p class="gets">${s.files.map(([n,u])=>u?`<a class="get" href="${esc(u)}">${icon('down')}${esc(n)}</a>`:`<span class="get wait">${icon('down')}${esc(n)}</span>`).join('')}</p>${s.files.some(([,u])=>!u)?'<small>준비 중</small>':''}</div></section>`};
 const kinds={
  title:()=>`<div class="cover"><div class="plate"><h1>${esc(deck.title)}</h1><p>${esc(deck.subtitle)}</p><img src="assets/img/pet-00.png" alt=""></div><p class="by">${esc(deck.who)}</p><p class="date">${esc(deck.date)}</p></div>`,
