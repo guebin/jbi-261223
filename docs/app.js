@@ -114,7 +114,7 @@ function graph(){
  return `<div class="graph"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><circle class="ring" cx="${cx}" cy="${cy}" r="92"/><circle class="ring" cx="${cx}" cy="${cy}" r="116"/>${lines}<g class="flow">${dots}</g></svg><a class="heart" href="#home" style="${pos([cx,cy])}" aria-label="첫 장"><img src="assets/img/pet-14.png" alt=""></a>${nodes}</div>`;
 }
 // 주석 — 그 장에만 붙는 풀이(content/deck.json 의 remarks) · 제목 옆 별표와 짝
-const remark=p=>{const r=deck.remarks?.[p.key];return r?`<p class="remark"><sup>*</sup><b>${esc(r[0])}</b> ${esc(r[1])}</p>`:''};
+const remark=p=>{const r=deck.remarks?.[p.key];return r?`<p class="remark"><sup>*</sup><b>${esc(r[0])}</b> ${r.slice(1).map(esc).join('<br>')}</p>`:''};
 const kinds={
  title:()=>`<div class="cover"><div class="plate"><h1>${esc(deck.title)}</h1><p>${esc(deck.subtitle)}</p><img src="assets/img/pet-00.png" alt=""></div><p class="by">${esc(deck.who)}</p><p class="date">${esc(deck.date)}</p></div>`,
  toc:graph,
