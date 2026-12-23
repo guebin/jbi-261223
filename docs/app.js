@@ -172,21 +172,17 @@ function search(){
   $('#hits').innerHTML=index.filter(r=>q.every(w=>(r[0]+r[1]+r[3]).toLowerCase().includes(w))).slice(0,40).map(([c,t,h])=>`<a href="${h}"><small>${esc(c)}</small>${esc(t)}</a>`).join('')||'<p>찾은 것이 없습니다.</p>'};
  input.oninput=show;input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)$('#hits a')?.click()};show();input.focus();
 }
-// 만화 — 크게 띄우고, 누르거나 → 를 치면 한 컷씩 다가간다(전체 → 1 → 2 → 3 → 4 → 전체)
-let cut=0;
+// 만화 — 누르면 네 컷을 크게 한 번 띄운다. 다시 누르거나 화살표 · Esc 를 치면 닫힌다(한 컷씩 다가가기는 뺌 — 대표 12-23 «산만하다 빼자»)
 function big(k){
- const p=pageAt(k),x=comicOf(k);cut=0;
- open(p.title,`<button class="stage" data-cut="1" aria-label="다음 컷"><img src="${x.src}" alt="${esc(x.alt)}"></button><div class="under"><nav>${[1,2,3,4].map(n=>`<button data-at="${n}" aria-label="${n}번째 컷">${n}</button>`).join('')}<button data-at="0">전체</button></nav><span>${esc(deck.credit)}</span></div>`,'poster');look(0);
+ const p=pageAt(k),x=comicOf(k);
+ open(p.title,`<button class="stage" data-do="close" aria-label="닫기"><img src="${x.src}" alt="${esc(x.alt)}"></button><div class="under"><span></span><span>${esc(deck.credit)}</span></div>`,'poster');
 }
-function look(n){cut=(n+5)%5;const s=$('.stage',dialog);if(!s)return;s.dataset.now=cut;$$('[data-at]',dialog).forEach(b=>b.classList.toggle('on',+b.dataset.at===cut))}
 const fulled=()=>document.fullscreenElement||document.webkitFullscreenElement;
 async function full(){try{const e=document.documentElement;await(fulled()?(document.exitFullscreen||document.webkitExitFullscreen).call(document):(e.requestFullscreen||e.webkitRequestFullscreen).call(e))}catch(_){}}
 const does={search,full,close:()=>shut(),all:()=>open('영상 모두 보기',sheet(),'list')};
 document.addEventListener('click',e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
- const b=e.target.closest('[data-turn],[data-do],[data-big],[data-cut],[data-at]');
- if(b?.dataset.cut)return look(cut+1);
- if(b?.dataset.at)return look(+b.dataset.at);
+ const b=e.target.closest('[data-turn],[data-do],[data-big]');
  if(b?.dataset.turn)return turn(+b.dataset.turn);
  if(b?.dataset.big)return big(b.dataset.big);
  if(b?.dataset.do)return does[b.dataset.do]();
@@ -201,7 +197,7 @@ document.addEventListener('keydown',e=>{
  if(e.altKey||e.ctrlKey||e.metaKey||e.isComposing||e.target.matches('input,textarea,select'))return;
  if(['1','2','3'].includes(e.key)&&playerKey(e.key)){e.preventDefault();return}
  const press=e.target.matches('a,button'),d=['ArrowRight','PageDown'].includes(e.key)||(e.key===' '&&!press)?1:['ArrowLeft','PageUp'].includes(e.key)?-1:0;
- if(dialog.open&&$('.stage',dialog)){if(d){e.preventDefault();look(cut+d)}return}
+ if(dialog.open&&$('.stage',dialog)){if(d){e.preventDefault();shut()}return}
  if(dialog.open){if(d&&shown&&e.key!==' '){e.preventDefault();$$('.under span:first-child a',dialog).at(d>0?-1:0)?.click()}return}
  if(d){e.preventDefault();turn(d)}
  else if(e.key==='Home'){e.preventDefault();location.hash='home'}
