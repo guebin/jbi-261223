@@ -195,7 +195,7 @@ const BOOK={"comics":{
   },
   {
    "key": "tutorial",
-   "title": "정봉이 튜토리얼"
+   "title": "튜토리얼"
   },
   {
    "key": "work",
@@ -213,7 +213,7 @@ const BOOK={"comics":{
  "together": [
   {
    "key": "tutorial",
-   "title": "정봉이 튜토리얼",
+   "title": "튜토리얼",
    "films": [
     "explorer",
     "calc",
@@ -604,11 +604,19 @@ const BOOK={"comics":{
    [
     25.7,
     "ChatGPT에 같은 질문"
+   ],
+   [
+    37.5,
+    "두 답을 견줌"
+   ],
+   [
+    45.0,
+    "정봉이가 더 잘 맞음"
    ]
   ],
   "src": "videos/concept.mp4",
   "poster": "assets/posters/concept.jpg",
-  "len": 49.27,
+  "len": 51.97,
   "size": [
    1280,
    912
@@ -751,4 +759,4 @@ const BOOK={"comics":{
   ],
   "made": "학습지원-펭귄판다스-효과견본1.mp4"
  }
-],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"3078905548","assets/posters/browser.jpg":"1576088650","assets/posters/calc.jpg":"1415902560","assets/posters/concept.jpg":"3121481939","assets/posters/explorer.jpg":"682076023","assets/posters/food.jpg":"2199043360","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"2190736323","assets/posters/notice.jpg":"1014695754","assets/posters/penguin.jpg":"3248970221","assets/posters/rstudio.jpg":"2462497364","assets/posters/stock.jpg":"1157196229","videos/browser.mp4":"3657650556","videos/calc.mp4":"551367189","videos/concept.mp4":"1900023443","videos/explorer.mp4":"2518581343","videos/food.mp4":"1261977576","videos/form.mp4":"3816272128","videos/jupyter.mp4":"922766347","videos/notice.mp4":"2336424808","videos/penguin.mp4":"1239709055","videos/rstudio.mp4":"2383866430","videos/stock.mp4":"33058533"}};
+],"stamp":{"assets/comic/concept.jpg":"2161331451","assets/comic/end.jpg":"563373671","assets/comic/form.jpg":"1849082979","assets/comic/intro.jpg":"1458995115","assets/comic/jupyter.jpg":"1035065072","assets/comic/notice.jpg":"1435971744","assets/comic/penguin.jpg":"1608981862","assets/comic/tutorial.jpg":"3078905548","assets/posters/browser.jpg":"1576088650","assets/posters/calc.jpg":"1415902560","assets/posters/concept.jpg":"2803226070","assets/posters/explorer.jpg":"682076023","assets/posters/food.jpg":"2199043360","assets/posters/form.jpg":"2427074836","assets/posters/jupyter.jpg":"2190736323","assets/posters/notice.jpg":"1014695754","assets/posters/penguin.jpg":"3248970221","assets/posters/rstudio.jpg":"2462497364","assets/posters/stock.jpg":"1157196229","videos/browser.mp4":"3657650556","videos/calc.mp4":"551367189","videos/concept.mp4":"842451949","videos/explorer.mp4":"2518581343","videos/food.mp4":"1261977576","videos/form.mp4":"3816272128","videos/jupyter.mp4":"922766347","videos/notice.mp4":"2336424808","videos/penguin.mp4":"1239709055","videos/rstudio.mp4":"2383866430","videos/stock.mp4":"33058533"}};
