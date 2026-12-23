@@ -115,11 +115,14 @@ function graph(){
 }
 // 주석 — 그 장에만 붙는 풀이(content/deck.json 의 remarks) · 제목 옆 별표와 짝
 const remark=p=>{const r=deck.remarks?.[p.key];return r?`<p class="remark"><sup>*</sup><b>${esc(r[0])}</b> ${r.slice(1).map(esc).join('<br>')}</p>`:''};
+// 맺으며 오른쪽 — 계정 요청 · 내려받기(content/deck.json 의 start). 주소가 아직 없으면 «준비 중»으로 보인다
+const begin=()=>{const s=deck.start;if(!s)return '';const at=s.mail[1],real=!/^x+@/i.test(at);
+ return `<section class="block begin"><h3>${esc(s.title)}</h3><div><img src="assets/img/pet-14.png" alt=""><h4>${esc(s.mail[0])}</h4><p class="at">${real?`<a href="mailto:${esc(at)}">${esc(at)}</a>`:esc(at)}</p><h4>${esc(s.get)}</h4><p class="gets">${s.files.map(([n,u])=>u?`<a class="get" href="${esc(u)}">${icon('down')}${esc(n)}</a>`:`<span class="get wait">${icon('down')}${esc(n)}</span>`).join('')}</p>${s.files.some(([,u])=>!u)?'<small>준비 중</small>':''}</div></section>`};
 const kinds={
  title:()=>`<div class="cover"><div class="plate"><h1>${esc(deck.title)}</h1><p>${esc(deck.subtitle)}</p><img src="assets/img/pet-00.png" alt=""></div><p class="by">${esc(deck.who)}</p><p class="date">${esc(deck.date)}</p></div>`,
  toc:graph,
  pair:p=>`<div class="pair ${p.films.length>1?'more':''}">${comic(p.comic)}${reel(p.films)}</div>${remark(p)}<p class="credit">${esc(deck.credit)}</p>`,
- solo:p=>`<div class="pair one">${comic(p.comic,'alone')}</div><p class="credit">${esc(deck.credit)}</p>`
+ solo:p=>`<div class="pair one${p.key==='end'&&deck.start?' duo':''}">${comic(p.comic,'alone')}${p.key==='end'?begin():''}</div><p class="credit">${esc(deck.credit)}</p>`
 };
 const tabs=p=>p.sec&&p.key!=='end'&&pages.filter(q=>q.sec===p.sec).length>1?`<nav class="tabs" aria-label="이 장의 영상">${pages.filter(q=>q.sec===p.sec).map(q=>`<a href="#${q.key}"${q===p?' aria-current="true"':''}>${esc(q.title)}</a>`).join('')}</nav>`:p.key==='end'?`<button class="swap" data-do="all">${icon('table')}영상 모두 보기</button>`:'';
 const sheet=()=>`<div class="sheet"><table><thead><tr><th>장</th><th>영상</th><th>학생이 한 말</th><th>길이</th><th>받기</th></tr></thead><tbody>${chapters.map(c=>filmsOf(c.key).map((v,i,L)=>`<tr>${i?'':`<th rowspan="${L.length}">${esc(c.title)}</th>`}<td><a href="#${v.id}/play">${esc(v.title)}</a></td><td>“${esc(v.say[0].slice(0,40))}${v.say[0].length>40?'…':''}”</td><td>${v.wait?'':stamp(v.len)}</td><td>${v.wait?'':`<a href="${v.src}" download="${esc(saveAs(v))}" aria-label="${esc(v.title)} 내려받기">${icon('down')}</a>`}</td></tr>`).join('')).join('')}</tbody></table></div>`;
